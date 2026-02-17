@@ -1,0 +1,28 @@
+[project]
+name = "simple-blog"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Mehdi Radfar",email = "metiii.py@gmail.com"}
+]
+license = {text = "MIT"}
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "django (>=6.0.2,<7.0.0)",
+    "python-decouple (>=3.8,<4.0)",
+    "ipython (>=9.10.0,<10.0.0)",
+    "django-taggit (>=6.1.0,<7.0.0)",
+    "markdown (>=3.10.2,<4.0.0)",
+    "psycopg (>=3.3.2,<4.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[dependency-groups]
+dev = [
+    "pytest (>=9.0.2,<10.0.0)"
+]
